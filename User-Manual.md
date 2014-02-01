@@ -49,11 +49,11 @@ The first step to begin using DyeVC is to add a new monitoring configuration. To
 
 ![DyeVC Add Configuration](http://sel.ic.uff.br/site/gems/files/2014/02/DyeVCCreateConfiguration.png)
 
-**Note 1**: The system name must be chosen carefully, because, as said before, this is used to group related clones together. Be sure to select an existing system name only if the monitoring configuration points to a clone of that system.
+**Note 1**: The **System Name** must be chosen carefully, because, as said before, this is used to group related clones together. Be sure to select an existing system name only if the monitoring configuration points to a clone of that system.
 
-**Note 2**: The clone name will be automatically chosen by the application, based on the folder name where the clone is located. This is, if you point the Clone Address to _/home/users/username/myprojects/xyz_, the Clone Name of this configuration will be _xyz_. This means that if you have two folders with the same name but in different paths, you will be able to add only one of them to be monitored. The other one will have to be renamed before you begin monitoring it.
+**Note 2**: The **Clone Name** will be automatically chosen by the application, based on the folder name where the clone is located. This is, if you point the **Clone Address** to _/home/users/username/myprojects/xyz_, the **Clone Name** of this configuration will be _xyz_. This means that if you have two folders with the same name but in different paths, you will be able to add only one of them to be monitored. The other one will have to be renamed before you begin monitoring it.
 
 ###Configuration
-The only configuration you may want to change in the application is the refresh rate. This setting tells DyeVC how much time it should wait between updating the state of all monitored repositories. This setting is in seconds and its default value is **300**, meaning that the application will check the repositories at each 5 minutes.
+The only configuration you may want to change in the application is the **Refresh Rate**. This setting tells DyeVC how much time it should wait between updating the state of all monitored repositories. This setting is in seconds and its default value is _300_, meaning that the application will check the repositories at each 5 minutes.
 
 ![DyeVC Settings](http://sel.ic.uff.br/site/gems/files/2014/02/DyeVCSettings.png)
