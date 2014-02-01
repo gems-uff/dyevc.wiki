@@ -1,4 +1,4 @@
 Welcome to the DyeVC Wiki and Documentation.
 
-* [User Manual](UserManual)
-* [Version History](VersionHistory)
+* [User Manual](User-Manual)
+* [Version History](Version-History)
