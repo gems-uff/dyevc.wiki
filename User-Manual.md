@@ -4,6 +4,7 @@ DyeVC is a non-obtrusive application that monitors Git repositories in order to 
 
 ##Running DyeVC
 DyeVC does not need to be formally installed. As it uses [Java Web Start technology](http://docs.oracle.com/javase/6/docs/technotes/guides/javaws/), all you have to do is point your browser to [this link](http://www.ic.uff.br/~ccesario/DyeVC/DyeVC.jnlp) and the application will automatically download and execute, creating a shortcut in your computer to ease future access.
+
 ###Pre-requisites
 You must have java 1.7 or above in order to run the application. If you have a previous version of java installed, the application will automatically download a newer version of java and will install it onto your machine. There is no need to have a Git client installed, as DyeVC uses java libraries to connect directly to Git repositories.
 
@@ -15,3 +16,11 @@ Even if you have Java already installed, sometimes a Java update can break the a
 
 If your specific combination of browser / operating system is not listed above, the chances are that the configuration will be already done when installing java.
 
+###Security Settings
+DyeVC does not run inside java sandbox, because it needs access to local file system in order to read the local Git repositories and to write work clones. The work clones are written under the `.dyevc` folder, stored in the user's home directory. DyeVC does not make any kind of changes to the user's clones. To have this write access, the application is sealed and all classes are signed with a certificate. As this is an experimental work, a self-signed certificate is used.
+
+Beginning with Java 1.7.51, Oracle established a new security policy to prohibit by default the execution of  applications that use a self-signed certificate. Thus, if your java version is 1.7.51 or above, DyeVC execution will be blocked with the message "_The application execution was blocked by security settings_".
+
+If this happens, all you have to do is to follow the procedure at [this site](http://www.java.com/en/download/faq/exception_sitelist.xml). You must include `http://www.ic.uff.br` in the **Exception Site List**. After this, DyeVC will run normally.
+
+Notice that this configuration must be done in the Java Control Panel associated with the java plugin used by your browser, and not the jdk. It is possible that you have Java installed on different paths on your machine. Check the correct path to configure the plugin properly.
