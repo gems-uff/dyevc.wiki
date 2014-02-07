@@ -103,3 +103,12 @@ This graph has the following characteristics:
     * Finally, if vertex does not belong to a tracked branch, it is painted in **GRAY**.
 
 Placing the mouse over a vertex shows detailed information about it.
+
+##Clearing the cache
+If any visualization does not match your configuration, it is possible that you have found a bug on the application. Although this bug may have already been fixed, DyeVC stores some cache information to speed up the analysis, and this cache must be cleared in order to fix the visualization.
+
+To clear the cache, right click on the desired monitored repository and then on **Clear Cache and Check Project**. This will clear the cache for that project and force DyeVC to check it again as if it was just added to the list of monitored repositories.
+
+If you want find a bug and want to report it, use the [New Issue Form](../issues/new). Please don't forget to check if your bug was already found by someone else, by checking the [opened issues list](../issues?state=open) or the [closed issues list](../issues?state=closed).
+
+
