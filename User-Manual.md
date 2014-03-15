@@ -93,6 +93,7 @@ Right clicking on any monitored repository and then on **Show Commit History** w
 This graph has the following characteristics:
 
 * Each vertex in the graph represents a known commit of this system in the topology.
+* If commit is head of any local/remote branch, it is painted with a heavier stroke.
 * Each vertex label shows the commit's five initial characters.
 * Each vertex is painted according to its existence in the local repository and those related to it 
 (those which this one pushes to or pulls from):
