@@ -112,4 +112,12 @@ To clear the cache, right click on the desired monitored repository and then on 
 
 If you want find a bug and want to report it, use the [New Issue Form](../issues/new). Please don't forget to check if your bug was already found by someone else, by checking the [opened issues list](../issues?state=open) or the [closed issues list](../issues?state=closed).
 
+##Connecting to a different database
+If you want to use a different database to store topology data, you must manually create or edit a preferences key, as described below, according to your operating system:
 
+* On Windows systems, use the regedit tool and create / edit the following keys under HKEY_CURRENT_USER\Software\JavaSoft\Prefs\br\uff\ic\dyevc\application\generalsettings (both keys must be created as String values):
+    * **databasePath**: this key stores the URL to your MongoDB instance;
+    * **appKey**: this key stores the application key used to access your MongoDB REST services.
+* On Linux or Mac systems, create the following text files under ~/Library/Preferences/br.uff.ic.dyevc.application/generalsettings:
+    * **databasePath**: this file must contain the URL to your MongoDB instance;
+    * **appKey**: this file must contain the application key used to access your MongoDB REST services.
